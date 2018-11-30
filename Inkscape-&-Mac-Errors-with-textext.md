@@ -1,6 +1,8 @@
-On my OS X system, by default, the textext give the error cannot find `pdflatex`.  
+On my OS X system, by default, the textext give the error "cannot find pdflatex".
 
-The version from https://pav.iki.fi/software/textext/ is no longer maintained.  One way to fix is to edit the plugin’s source.  Don’t worry, it is an easy fix.
+The original version of [textext](https://pav.iki.fi/software/textext/) 
+is no longer maintained.  One way to fix is to edit the plugin’s source.  
+Don’t worry, it is an easy fix.
 
 First, find out where you pdflatex is by running the shell command:
 
